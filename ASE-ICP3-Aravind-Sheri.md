@@ -21,6 +21,24 @@ Steps involved in creating the application.
 
 Below are the screenshots of the application and the outputs.
 
+Edamam and Watson Text to Speech API Credentials:
+![Credentials](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Credentils.PNG)
+
+Application in WebStorm:
+![Application](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Nutrition%20Application.PNG)
+
+Nutrition Front end page:
+![Front End](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Nutrition_Frontend_Page.PNG) 
+
+Nutrition Details after clicking the Get Nutrition Details:
+![Nutrition Details](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Nutrition_Details.PNG)
+
+Speech Button:
+![Speech](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Speech_button.PNG)
+
+Voice Page:
+![Voice](https://raw.githubusercontent.com/sheriaravind/ASE-ICP3/master/Screenshots/Voice.PNG)
+
 
 
 
