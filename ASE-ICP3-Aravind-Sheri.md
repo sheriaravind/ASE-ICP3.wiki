@@ -2,6 +2,13 @@ Name - Aravind Sheri,
 Class_id - 36,
 Team - 10-2
 
+Technical Partner - Sharath Koppu
+Class_id - 13,
+Team - 10-2
+
+Link for the ICP-3 wiki page of Sarath Koppu:
+https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%233:-Mashup-Application-using-Edamam-and-Watson-API
+
 Problem Statement - Make a Mashup application using Edamam API to display Calories and Total Weight and use Watson Text to 
                     speech API to speak out the searched keyword.
 
