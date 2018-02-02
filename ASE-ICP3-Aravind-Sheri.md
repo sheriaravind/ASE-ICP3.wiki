@@ -19,6 +19,12 @@ Steps involved in creating the application.
    with the Watson Text to Speech API with the created credentials and produce speech of the entered input value i.e, 
    food. 
 
+Below are the screenshots of the application and the outputs.
+
+
+
+
+
  
  
 
