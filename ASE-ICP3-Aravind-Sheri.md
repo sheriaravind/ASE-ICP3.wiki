@@ -5,6 +5,8 @@ Team - 10-2
 Problem Statement - Make a Mashup application using Edamam API to display Calories and Total Weight and use Watson Text to 
                     speech API to speak out the searched keyword.
 
+Source Code - https://github.com/sheriaravind/ASE-ICP3
+
 Steps involved in creating the application.
 
 1. Created application id and key for Edamam API and Watson Text to Speech API.
